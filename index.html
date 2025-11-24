@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+   
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Selamat Hari Guru❤️❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #f7f7fb;
+      --card: #ffffff;
+      --primary: #2f6fed;
+      --accent: #7af4ff;
+      --text: #232629;
+      --muted: #6b7280;
+      --gold: #f6c953;
+      --success: #4bf288;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:
+        radial-gradient(22rem 22rem at 10% 10%, #e7f0ff 0%, transparent 60%),
+        radial-gradient(24rem 24rem at 90% 20%, #ffeaf0 0%, transparent 60%),
+        var(--bg);
+      color:var(--text);
+    }
+    header{
+      text-align:center;
+      padding:48px 20px 24px;
+    }
+    .badge{
+      display:inline-block;
+      padding:6px 12px;
+      border-radius:999px;
+      background: #eef2ff;
+      color: var(--primary);
+      font-weight:600;
+      letter-spacing:0.3px;
+    }
+    h1{
+      margin:14px 0 10px;
+      font-size: clamp(28px, 5vw, 42px);
+      line-height:1.12;
+    }
+    .subtitle{
+      color:var(--muted);
+      max-width:650px;
+      margin:0 auto;
+    }
+    .container{
+      max-width:980px;
+      margin:24px auto 56px;
+      padding:0 20px;
+      display:grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap:22px;
+    }
+    @media (max-width:900px){
+      .container{grid-template-columns:1fr}
+    }
+    .card{
+      background:var(--card);
+      border:1px solid #e8e8ef;
+      border-radius:18px;
+      box-shadow: 0 12px 30px rgba(20,40,90,0.08);
+      overflow:hidden;
+    }
+    .card .inner{padding:22px}
+    .banner{
+      height:180px;
+      background: linear-gradient(135deg, #2f6fed, #7aa7ff);
+      position:relative;
+      display:flex;align-items:center;justify-content:center;
+      color:white;
+    }
+    .banner svg{position:absolute;opacity:0.1}
+    .avatar{
+      width:92px;height:92px;border-radius:50%;
+      border:4px solid #fff; box-shadow:0 8px 18px rgba(0,0,0,0.12);
+      position:absolute;bottom:-46px;left:22px;object-fit:cover;background:#fff;
+    }
+    .byline{margin-top:52px;color:var(--muted)}
+    .quote{
+      font-size:18px;line-height:1.6;margin:14px 0 0;
+    }
+    .signature{
+      margin-top:16px;font-weight:700;color:#111;
+    }
+    .buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .btn{
+      padding:10px 14px;border-radius:10px;border:1px solid #dfe3f0;
+      background:#fff;color:#111;font-weight:600;cursor:pointer;
+      transition:.2s ease; box-shadow:0 2px 8px rgba(0,0,0,0.06)
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .btn.primary{background:var(--primary);border-color:transparent;color:#fff}
+    .btn.accent{background:var(--accent);border-color:transparent;color:#111}
+    .facts{
+      display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px
+    }
+    @media (max-width:560px){.facts{grid-template-columns:1fr}}
+    .fact{
+      padding:12px 14px;border:1px dashed #e1e5ef;border-radius:12px;background:#fafbff
+    }
+    .progress{
+      height:10px;border-radius:999px;background:#eef2ff;overflow:hidden;margin-top:8px
+    }
+    .progress > span{
+      display:block;height:100%;background:linear-gradient(90deg,var(--success),#a7f3d0)
+    }
+
+    /* Right column */
+    .card.small .inner{padding:18px}
+    .list{
+      display:flex;flex-direction:column;gap:10px;margin-top:8px
+    }
+    .list-item{
+      display:flex;gap:12px;align-items:flex-start;
+      padding:10px;border:1px solid #e8e8ef;border-radius:12px;background:#fcfcff
+    }
+    .list-item .icon{
+      width:34px;height:34px;border-radius:8px;display:grid;place-items:center;
+      background:#eef2ff;color:var(--primary);font-weight:700
+    }
+    .confetti{
+      position:fixed;inset:0;pointer-events:none;z-index:999
+    }
+    footer{
+      text-align:center;color:var(--muted);padding:16px 20px 40px
+    }
+    .heart{color:#e11d48}
+  </style>
+</head>
+<body>
+  <div id="qrcode"></div>
+
+
+  <header>
+    <span class="badge">Selamat Hari Guru</span>
+    <h1>Terima Kasih Ibu dan Bapak Guru❤️❤️.</h1>
+    <p class="subtitle">Kartu digital kecil dari Alesha untuk ibu bapak guru sebagai ucapan terimakasih lesha. Semoga berkah ibu/bapak.</p>
+  </header>
+
+  <main class="container">
+    <!-- Kartu ucapan -->
+    <section class="card">
+      <div class="banner">
+        <svg width="240" height="240" viewBox="0 0 240 240" fill="none">
+          <circle cx="50" cy="80" r="18" stroke="white" stroke-width="3"/>
+          <rect x="150" y="50" width="52" height="28" rx="8" stroke="white" stroke-width="3"/>
+          <path d="M20 200 C 80 160, 160 180, 220 140" stroke="white" stroke-width="3"/>
+        </svg>
+        <!-- Ganti src dengan foto guru atau simbol -->
+        <img class="avatar" src="Lesha.jpg" alt="Foto Lesha;">
+      </div>
+      <div class="inner">
+        <p class="byline"><strong>Dari:</strong> Alesha Zahra • Kelas VII • MTsN 2 Sekupang</p>
+        <p class="quote">“Ilmu yang Ibu/Bapak ajarkan bukan hanya menambah pengetahuan, tetapi juga menuntun akhlak. Semoga Allah membalas jasa ibu dan bapa guru yang mau dengan ikhlas mengajar lesha.”</p>
+        <p class="signature">— Dengan hormat dari Lesha untuk Ibu/Bapak <span class="heart">♥</span></p>
+
+        <div class="buttons">
+          <button class="btn primary" id="btnConfetti">konfeti</button>
+          <button class="btn" id="btnAudio">musik</button>
+          <button class="btn accent" id="btnMessage">click heree</button>
+        </div>
+
+        <div class="facts">
+          <div class="fact">
+            <strong>Alasan terima kasih lesha kepada Ibu/Bapak:</strong>
+            <ul style="margin:8px 0 0 18px">
+              <li>Kesabaran menjelaskan sampai paham.</li>
+              <li>Kasih sayang dan semangat yang tulus.</li>
+              <li>Mendorong berani tampil dan bertanya.</li>
+            </ul>
+          </div>
+          <div class="fact">
+            <strong>Janji Lesha:</strong>
+            <div class="progress" aria-label="Komitmen belajar">
+              <span style="width: 82%"></span>
+            </div>
+            <small style="color:var(--muted)">Fokus belajar, hormat dan sopan pada guru, ga lupa selalu berbuat baik.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kartu kanan: pesan tambahan dan doa -->
+    <aside class="card small">
+      <div class="inner">
+        <h3 style="margin:0 0 8px">Doa untuk Ibu/Bapak Guru
+        </h3>
+        <p style="color:var(--muted)">Allahumma zidni 'ilman nafi'an, warzuqna fahman, waj'alna mimman yanfau bihi.</p>
+        <div class="list">
+          <div class="list-item">
+            <div class="icon">A</div>
+            <div>
+              <strong>Amanah:</strong>
+              <p style="margin:6px 0 0">Lesha usahakan menjaga amanah belajar dan selalu mengerjakan tugas, jujur saat ujian, dan saling menolong.</p>
+            </div>
+          </div>
+          <div class="list-item">
+            <div class="icon">S</div>
+            <div>
+              <strong>Semangat:</strong>
+              <p style="margin:6px 0 0">Terus semangat mengajar, Ibu/ Bapak Guru. Semoga dari didikan ibu bapak guru, lesha jadi anak yang sukses.</p>
+            </div>
+          </div>
+          <div class="list-item">
+            <div class="icon">H</div>
+            <div>
+              <strong>Hormat:</strong>
+              <p style="margin:6px 0 0">Hormat lesha akan selalu ada bu/pak, bukan hanya di kelas, tetapi juga dalam keseharian Lesha.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    Dibuat dengan sepenuh hatioleh Alesha Zahra• 2025 • Terima kasih, ibu/bapak guru. Lesha sayang kalian! ❤️
+  </footer>
+
+  <!-- Confetti + Audio + Modal -->
+  <canvas class="confetti" id="confettiCanvas"></canvas>
+  <audio id="bgMusic" src="lagu.mp3" preload="auto"></audio>
+
+  <script>
+    // Musik sederhana
+    const audio = document.getElementById('bgMusic');
+    const btnAudio = document.getElementById('btnAudio');
+    btnAudio.addEventListener('click', () => {
+      if(audio.paused){ audio.play(); btnAudio.textContent = 'Jeda musik'; }
+      else{ audio.pause(); btnAudio.textContent = 'Putar musik'; }
+    });
+
+    // Pesan pribadi (modal ringan)
+    const btnMsg = document.getElementById('btnMessage');
+    btnMsg.addEventListener('click', () => {
+      const message = `
+Kepada Ibu/Bapak Guru,
+
+Terima kasih atas waktu, doa, dan perhatian yang tak terlihat namun selalu terasa.
+Lesha akan terus belajar, menjaga adab, dan membawa nama baik sekolah maupun nama baik ibu bapak guru.
+
+Hormat saya,
+Alesha Zahra
+      `;
+      alert(message);
+    });
+
+    // Confetti minimal
+    const canvas = document.getElementById('confettiCanvas');
+    const ctx = canvas.getContext('2d');
+    let W, H;
+    function resize(){ W = canvas.width = innerWidth; H = canvas.height = innerHeight; }
+    addEventListener('resize', resize); resize();
+
+    function random(min,max){ return Math.random()*(max-min)+min; }
+    function confettiBurst(){
+      const pieces = [];
+      const colors = ['#2f6fed','#7aa7ff','#ff7aa2','#f6c953','#22c55e'];
+      for(let i=0;i<120;i++){
+        pieces.push({
+          x: W/2 + random(-80,80),
+          y: H/2 + random(-60,60),
+          r: random(2,4),
+          w: random(6,10),
+          h: random(10,18),
+          vy: random(-3,-6),
+          vx: random(-4,4),
+          rot: random(0,Math.PI*2),
+          vr: random(-0.08,0.08),
+          color: colors[Math.floor(Math.random()*colors.length)]
+        });
+      }
+      let t = 0;
+      function draw(){
+        t++;
+        ctx.clearRect(0,0,W,H);
+        pieces.forEach(p=>{
+          p.vy += 0.12; // gravity
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += p.vr;
+          ctx.save();
+          ctx.translate(p.x,p.y);
+          ctx.rotate(p.rot);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);
+          ctx.restore();
+        });
+        if(t<300) requestAnimationFrame(draw);
+        else ctx.clearRect(0,0,W,H);
+      }
+      draw();
+    }
+    document.getElementById('btnConfetti').addEventListener('click', confettiBurst);
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  
+</script>
+</body>
+</html>
